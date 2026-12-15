@@ -21,3 +21,11 @@ Requires macOS with the Xcode Command Line Tools (`xcode-select --install`).
 | `src/index.html`, `src/main.js` | Terminal page wiring xterm.js to the native side |
 | `vendor/xterm/` | Bundled xterm.js (MIT, see its LICENSE) |
 | `assets/` | `Info.plist`, app icon |
+
+## Author
+
+**Iabur Rahman** ([@iabur](https://github.com/iabur))
+
+## License
+
+[MIT](LICENSE) © 2026 Iabur Rahman. The bundled xterm.js is MIT-licensed by its authors (see `vendor/xterm/LICENSE`).
